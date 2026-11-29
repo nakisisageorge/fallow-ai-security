@@ -110,7 +110,7 @@ tower-lsp-server = "0.23"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "io-std", "process", "signal", "time"] }
 
 # File watching
-notify = "8"
+notify = "9"
 
 # Browser
 open = "5"
